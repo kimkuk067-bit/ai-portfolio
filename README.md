@@ -32,7 +32,6 @@
 
 | 포트폴리오 | 담은 내용 | 파일 |
 | --- | --- | --- |
-| **[서비스 개발과 바이브 코딩](./docs/01-development.pdf)** | 개인 소프트웨어 6개를 기획하고 구현한 과정과 실제 제품 화면 | [PDF 다운로드](https://github.com/kimkuk067-bit/ai-portfolio/raw/refs/heads/main/docs/01-development.pdf) 7쪽 |
 | **[비개발 문제 해결과 AI 활용](./docs/02-ai-in-practice.pdf)** | 자료 검색, 에이전트 협업, 제품 기획, 오류 분석 등 11개 사례 | [PDF 다운로드](https://github.com/kimkuk067-bit/ai-portfolio/raw/refs/heads/main/docs/02-ai-in-practice.pdf) 13쪽 |
 
 제목을 선택하면 GitHub에서 미리 볼 수 있습니다. 문서 안의 목차와 외부 링크는 PDF를 내려받아 이용해 주세요.
